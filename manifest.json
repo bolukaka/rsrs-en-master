@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "package": "com.square_enix.android_googleplay.RSRS",
+  "master_version": "20261207020531761",
+  "master_cache_key": "191a226110e5f7b313d3e15263e8ec2d",
+  "original": {
+    "url": "https://github.com/bolukaka/rsrs-en-master/releases/download/en-master-20261207020531761-r1/master-original.bundle",
+    "sha256": "2dfe7621cc064b58d65b0dd9a55bf13bc1d243b04e29f632b6752e2b08d80729",
+    "bytes": 5302888
+  },
+  "english": {
+    "url": "https://github.com/bolukaka/rsrs-en-master/releases/download/en-master-20261207020531761-r1/master-english.bundle",
+    "sha256": "ab702f2afc0fbb86626cddc5965610428e16073c63eb1b1e4d9b593275ff70bc",
+    "bytes": 12957820
+  }
+}
